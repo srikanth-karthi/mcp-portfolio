@@ -104,7 +104,7 @@ jobs:
 
       - name: "📤 Upload Coverage to Artifacts"
         if: always()
-        uses: actions/upload-artifact@v4
+        uses: actions/upload-artifact@v5
         with:
           name: coverage-sonar
           path: coverage/
@@ -167,7 +167,7 @@ jobs:
           output-file: sbom.spdx.json
 
       - name: "📤 Upload SBOM as Artifact"
-        uses: actions/upload-artifact@v4
+        uses: actions/upload-artifact@v5
         with:
           name: sbom
           path: sbom.spdx.json
@@ -305,7 +305,7 @@ jobs:
 
       - name: "📤 Upload Package Checksums"
         if: steps.check_github_npm.outputs.exists == 'false'
-        uses: actions/upload-artifact@v4
+        uses: actions/upload-artifact@v5
         with:
           name: npm-github-checksums
           path: npm-checksums.txt
@@ -430,7 +430,7 @@ jobs:
           cat python-checksums.txt
 
       - name: "📤 Upload Python Checksums"
-        uses: actions/upload-artifact@v4
+        uses: actions/upload-artifact@v5
         with:
           name: python-pypi-checksums
           path: python-checksums.txt
@@ -1056,7 +1056,7 @@ jobs:
           cat security-report.md
 
       - name: "📤 Upload Security Report"
-        uses: actions/upload-artifact@v4
+        uses: actions/upload-artifact@v5
         with:
           name: security-report
           path: security-report.md
