@@ -192,7 +192,7 @@ jobs:
           echo "✅ Submodule updated to latest version"
 
       - name: "📥 Download SBOM Artifact"
-        uses: actions/download-artifact@v6
+        uses: actions/download-artifact@v7
         with:
           name: sbom
 
@@ -1013,7 +1013,7 @@ jobs:
           echo "✅ Verification process completed"
 
       - name: "📥 Download All Checksums"
-        uses: actions/download-artifact@v6
+        uses: actions/download-artifact@v7
         with:
           pattern: '*-checksums'
           path: checksums/
