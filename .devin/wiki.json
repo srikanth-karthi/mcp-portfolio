@@ -1,0 +1,281 @@
+{
+  "repo_notes": [
+    {
+      "content": ""
+    }
+  ],
+  "pages": [
+    {
+      "title": "Overview",
+      "purpose": "Introduce the MCP Portfolio Server project, explaining what it is, its dual-stack architecture (Node.js and Python), and its primary use case as a Model Context Protocol server for portfolio data",
+      "page_notes": [
+        {
+          "content": ""
+        }
+      ]
+    },
+    {
+      "title": "Getting Started",
+      "purpose": "Guide users through initial setup and first use of the MCP Portfolio Server",
+      "page_notes": [
+        {
+          "content": ""
+        }
+      ]
+    },
+    {
+      "title": "Installation Methods",
+      "purpose": "Detailed guide for installing the server via npm (public and GitHub Packages), pip (PyPI), or Docker (Hub and GHCR)",
+      "parent": "Getting Started",
+      "page_notes": [
+        {
+          "content": ""
+        }
+      ]
+    },
+    {
+      "title": "Quick Start Guide",
+      "purpose": "Get the server running quickly with minimal configuration using Docker Compose or direct execution",
+      "parent": "Getting Started",
+      "page_notes": [
+        {
+          "content": ""
+        }
+      ]
+    },
+    {
+      "title": "Configuration",
+      "purpose": "Explain environment variables (DATA_PATH, NODE_ENV, PYTHONUNBUFFERED), runtime selection, and data file setup",
+      "parent": "Getting Started",
+      "page_notes": [
+        {
+          "content": ""
+        }
+      ]
+    },
+    {
+      "title": "Architecture",
+      "purpose": "Deep dive into the system's technical architecture and design decisions",
+      "page_notes": [
+        {
+          "content": ""
+        }
+      ]
+    },
+    {
+      "title": "Dual-Stack Implementation",
+      "purpose": "Explain how the Node.js and Python implementations provide equivalent functionality while using different runtimes",
+      "parent": "Architecture",
+      "page_notes": [
+        {
+          "content": ""
+        }
+      ]
+    },
+    {
+      "title": "MCP Server Core",
+      "purpose": "Document the Model Context Protocol server implementation, stdio transport, request handling, and tool execution",
+      "parent": "Architecture",
+      "page_notes": [
+        {
+          "content": ""
+        }
+      ]
+    },
+    {
+      "title": "Portfolio Data System",
+      "purpose": "Explain the Git submodule data architecture, data loading mechanism, path resolution, and JSON schema",
+      "parent": "Architecture",
+      "page_notes": [
+        {
+          "content": ""
+        }
+      ]
+    },
+    {
+      "title": "Tool Functions",
+      "purpose": "Comprehensive documentation of the five tool functions: search_portfolio, get_portfolio_categories, get_portfolio_item, get_contact_info, get_tech_stack",
+      "parent": "Architecture",
+      "page_notes": [
+        {
+          "content": ""
+        }
+      ]
+    },
+    {
+      "title": "Deployment",
+      "purpose": "Guide for deploying the MCP Portfolio Server in various environments",
+      "page_notes": [
+        {
+          "content": ""
+        }
+      ]
+    },
+    {
+      "title": "Docker Deployment",
+      "purpose": "Detailed guide for containerized deployment including multi-stage builds, three runtime targets, and Docker Compose orchestration",
+      "parent": "Deployment",
+      "page_notes": [
+        {
+          "content": ""
+        }
+      ]
+    },
+    {
+      "title": "Package Installation",
+      "purpose": "Guide for installing via package managers (npm from multiple registries, pip from PyPI) and using npx/python -m execution",
+      "parent": "Deployment",
+      "page_notes": [
+        {
+          "content": ""
+        }
+      ]
+    },
+    {
+      "title": "Claude Desktop Integration",
+      "purpose": "Specific instructions for integrating with Claude Desktop using the six supported configuration methods",
+      "parent": "Deployment",
+      "page_notes": [
+        {
+          "content": ""
+        }
+      ]
+    },
+    {
+      "title": "Development",
+      "purpose": "Guide for contributors and developers working on the MCP Portfolio Server codebase",
+      "page_notes": [
+        {
+          "content": ""
+        }
+      ]
+    },
+    {
+      "title": "Development Setup",
+      "purpose": "Instructions for setting up local development environment for Node.js, Python, and Docker workflows",
+      "parent": "Development",
+      "page_notes": [
+        {
+          "content": ""
+        }
+      ]
+    },
+    {
+      "title": "Testing Guide",
+      "purpose": "Comprehensive guide to the testing infrastructure including unit tests, integration tests, coverage requirements, and test fixtures",
+      "parent": "Development",
+      "page_notes": [
+        {
+          "content": ""
+        }
+      ]
+    },
+    {
+      "title": "Code Quality & Standards",
+      "purpose": "Document coding standards for JavaScript/Node.js and Python, along with automated quality tools (DeepSource, SonarCloud)",
+      "parent": "Development",
+      "page_notes": [
+        {
+          "content": ""
+        }
+      ]
+    },
+    {
+      "title": "CI/CD & Distribution",
+      "purpose": "Comprehensive documentation of the automated build, test, security, and publishing pipeline",
+      "page_notes": [
+        {
+          "content": ""
+        }
+      ]
+    },
+    {
+      "title": "Publishing Pipeline",
+      "purpose": "Detailed walkthrough of the GitHub Actions workflow that publishes to seven different endpoints",
+      "parent": "CI/CD & Distribution",
+      "page_notes": [
+        {
+          "content": ""
+        }
+      ]
+    },
+    {
+      "title": "Security & Supply Chain",
+      "purpose": "Document the defense-in-depth security model including pre-publish gates, SBOM generation, container signing, and provenance attestations",
+      "parent": "CI/CD & Distribution",
+      "page_notes": [
+        {
+          "content": ""
+        }
+      ]
+    },
+    {
+      "title": "Multi-Registry Distribution",
+      "purpose": "Explain the strategy for publishing to multiple registries (GitHub Packages, npmjs.org, PyPI, GHCR, Docker Hub) with version collision detection",
+      "parent": "CI/CD & Distribution",
+      "page_notes": [
+        {
+          "content": ""
+        }
+      ]
+    },
+    {
+      "title": "Dependency Management",
+      "purpose": "Document Dependabot configuration for automated dependency updates across npm, pip, GitHub Actions, and Docker",
+      "parent": "CI/CD & Distribution",
+      "page_notes": [
+        {
+          "content": ""
+        }
+      ]
+    },
+    {
+      "title": "Contributing",
+      "purpose": "Guide for contributors including workflow, pull request process, issue templates, and community standards",
+      "page_notes": [
+        {
+          "content": ""
+        }
+      ]
+    },
+    {
+      "title": "Reference",
+      "purpose": "Technical reference documentation for APIs, schemas, and configurations",
+      "page_notes": [
+        {
+          "content": ""
+        }
+      ]
+    },
+    {
+      "title": "Tool API Reference",
+      "purpose": "Complete API documentation for all five tool functions including parameters, return types, and examples",
+      "parent": "Reference",
+      "page_notes": [
+        {
+          "content": ""
+        }
+      ]
+    },
+    {
+      "title": "Environment Variables",
+      "purpose": "Reference for all environment variables including DATA_PATH, NODE_ENV, and PYTHONUNBUFFERED",
+      "parent": "Reference",
+      "page_notes": [
+        {
+          "content": ""
+        }
+      ]
+    },
+    {
+      "title": "Portfolio Data Schema",
+      "purpose": "Document the structure of portfolio data including categories, required fields, and the Git submodule approach",
+      "parent": "Reference",
+      "page_notes": [
+        {
+          "content": ""
+        }
+      ]
+    }
+  ]
+}
