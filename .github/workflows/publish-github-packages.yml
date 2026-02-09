@@ -27,7 +27,7 @@ jobs:
     name: "🔒 Gitleaks - Secret Detection"
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v5
+      - uses: actions/checkout@v6
         with:
           fetch-depth: 0
           submodules: recursive
@@ -51,7 +51,7 @@ jobs:
       pull-requests: write
     steps:
       - name: "🔄 Checkout Repository"
-        uses: actions/checkout@v5
+        uses: actions/checkout@v6
         with:
           submodules: recursive
           token: ${{ secrets.GH_PAT }}
@@ -73,7 +73,7 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - name: "🔄 Checkout Repository"
-        uses: actions/checkout@v5
+        uses: actions/checkout@v6
         with:
           fetch-depth: 0
           submodules: recursive
@@ -122,7 +122,7 @@ jobs:
     runs-on: ubuntu-latest
     needs: gitleaks-scan
     steps:
-      - uses: actions/checkout@v5
+      - uses: actions/checkout@v6
         with:
           submodules: recursive
           token: ${{ secrets.GH_PAT }}
@@ -149,7 +149,7 @@ jobs:
       contents: write
     steps:
       - name: "🔄 Checkout Repository"
-        uses: actions/checkout@v5
+        uses: actions/checkout@v6
         with:
           submodules: recursive
           token: ${{ secrets.GH_PAT }}
@@ -181,7 +181,7 @@ jobs:
       contents: read
     steps:
       - name: "🔄 Checkout Repository"
-        uses: actions/checkout@v5
+        uses: actions/checkout@v6
         with:
           submodules: recursive
           token: ${{ secrets.GH_PAT }}
@@ -234,7 +234,7 @@ jobs:
       packages: write
     steps:
       - name: "🔄 Checkout Repository"
-        uses: actions/checkout@v5
+        uses: actions/checkout@v6
         with:
           submodules: recursive
           token: ${{ secrets.GH_PAT }}
@@ -329,7 +329,7 @@ jobs:
       contents: read
     steps:
       - name: "🔄 Checkout Repository"
-        uses: actions/checkout@v5
+        uses: actions/checkout@v6
         with:
           submodules: recursive
           token: ${{ secrets.GH_PAT }}
@@ -398,7 +398,7 @@ jobs:
       contents: read
     steps:
       - name: "🔄 Checkout Repository"
-        uses: actions/checkout@v5
+        uses: actions/checkout@v6
         with:
           submodules: recursive
           token: ${{ secrets.GH_PAT }}
@@ -472,7 +472,7 @@ jobs:
       attestations: write
     steps:
       - name: "🔄 Checkout Repository"
-        uses: actions/checkout@v5
+        uses: actions/checkout@v6
         with:
           submodules: recursive
           token: ${{ secrets.GH_PAT }}
@@ -526,7 +526,7 @@ jobs:
       attestations: write
     steps:
       - name: "🔄 Checkout Repository"
-        uses: actions/checkout@v5
+        uses: actions/checkout@v6
         with:
           submodules: recursive
           token: ${{ secrets.GH_PAT }}
@@ -580,7 +580,7 @@ jobs:
       attestations: write
     steps:
       - name: "🔄 Checkout Repository"
-        uses: actions/checkout@v5
+        uses: actions/checkout@v6
         with:
           submodules: recursive
           token: ${{ secrets.GH_PAT }}
@@ -720,7 +720,7 @@ jobs:
       contents: read
     steps:
       - name: "🔄 Checkout Repository"
-        uses: actions/checkout@v5
+        uses: actions/checkout@v6
         with:
           submodules: recursive
           token: ${{ secrets.GH_PAT }}
@@ -768,7 +768,7 @@ jobs:
       contents: read
     steps:
       - name: "🔄 Checkout Repository"
-        uses: actions/checkout@v5
+        uses: actions/checkout@v6
         with:
           submodules: recursive
           token: ${{ secrets.GH_PAT }}
@@ -816,7 +816,7 @@ jobs:
       contents: read
     steps:
       - name: "🔄 Checkout Repository"
-        uses: actions/checkout@v5
+        uses: actions/checkout@v6
         with:
           submodules: recursive
           token: ${{ secrets.GH_PAT }}
@@ -917,7 +917,7 @@ jobs:
         target: [nodejs, python, multi]
     steps:
       - name: "🔄 Checkout Repository"
-        uses: actions/checkout@v5
+        uses: actions/checkout@v6
         with:
           submodules: recursive
           token: ${{ secrets.GH_PAT }}
@@ -980,7 +980,7 @@ jobs:
       attestations: read
     steps:
       - name: "🔄 Checkout Repository"
-        uses: actions/checkout@v5
+        uses: actions/checkout@v6
         with:
           submodules: recursive
           token: ${{ secrets.GH_PAT }}
